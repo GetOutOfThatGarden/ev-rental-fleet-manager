@@ -1,47 +1,53 @@
-# Zalo Mini App
+# EV Fleet Manager - The Motorbike Station (Da Nang)
 
-## Development
+## 🛵 Overview
+**EV Fleet Manager** is a specialized Zalo Mini App prototype designed for **The Motorbike Station**, a rental operator in Da Nang, Vietnam. It provides a real-time command center for managing a dedicated fleet of **VinFast Electric Scooters** (Evo 200 Lite & Feliz Lite).
 
-### Using Zalo Mini App Extension
+This prototype was developed for a **Vibe Coding Hackathon** in April 2026.
 
-1. Install [Visual Studio Code](https://code.visualstudio.com/download) and [Zalo Mini App Extension](https://mini.zalo.me/docs/dev-tools).
-1. In the **Home** tab, process **Config App ID** and **Install Dependencies**.
-1. Navigate to the **Run** tab, select the suitable launcher, and click **Start**.
+## 🚀 The Problem & Solution
 
-### Using Zalo Mini App CLI
+### The Problem:
+Traditional fleet management in Vietnam often relies on manual spreadsheets, physical ID collateral (which is risky/illegal), and a lack of real-time visibility into vehicle health and battery levels. For a modern EV fleet like **The Motorbike Station**, managers need to know exactly:
+1.  **Inventory Status:** Which bikes are available, dispatched, or in maintenance?
+2.  **Telemetry:** Where are the bikes moving, and is the battery dangerously low?
+3.  **Infrastructure:** Where is the nearest **V-Green Charging Station** for low-battery units?
+4.  **Digital Settlement:** How much should the customer be charged based on specific model tiers?
 
-1. [Install Node JS](https://nodejs.org/en/download/).
-1. [Install Zalo Mini App CLI](https://mini.zalo.me/docs/dev-tools/cli/intro/).
-1. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-1. **Start** the dev server:
-   ```bash
-   zmp start
-   ```
-1. **Open** `localhost:3000` in your browser.
+### The Solution:
+**EV Fleet Manager** provides a "Single Pane of Glass" for the fleet manager to oversee the entire Da Nang operation:
+-   **VinFast-Exclusive Telemetry:** Mocked real-time GPS and State of Charge (SoC) tracking.
+-   **Digital Dispatch Flow:** Forces a pre-rental safety check (Brakes, Tires, Sanitation) before a bike is released.
+-   **Infrastructure Integration:** A dedicated map layer for the **V-Green Charging/Swap Network**.
+-   **Dynamic Pricing Engine:** Automatic calculation of rental costs for the Evo 200 Lite (150k/day) and Feliz Lite (165k/day).
 
-## Deployment
+## 🛠 Features
+-   **Interactive Map:** Visualizes the fleet across Da Nang with battery status pins.
+-   **Fleet Health Check:** Mandatory check-out list for dispatch.
+-   **Live Monitoring:** Dynamic simulation of GPS movement and battery drain during active rides.
+-   **Settlement Invoices:** Professional digital invoices for rental returns.
+-   **V-Green Toggle:** See available charging slots nearby to optimize fleet uptime.
 
-1. **Create** a mini program. For instructions on how to create a mini program, please refer to the [Coffee Shop Tutorial](https://mini.zalo.me/tutorial/coffee-shop/step-1/)
+## 🏗 Technology Stack
+-   **Frontend:** React (Vite) + Zalo Mini App SDK + ZaUI.
+-   **State Management:** Jotai (for real-time telemetry synchronization).
+-   **Styling:** Tailwind CSS (Optimized for ZMP's 10MB limit).
+-   **Data Layer:** Client-side Mock Engine for high-fidelity VinFast B2B telemetry simulation.
 
-1. **Deploy** your mini program to Zalo using the mini app ID created.
+## 📈 Pricing Tiers (The Motorbike Station)
+-   **VinFast Evo 200 Lite:** 150,000 VND / Day (1,800,000 VND / 30 Days).
+-   **VinFast Feliz Lite:** 165,000 VND / Day (1,980,000 VND / 30 Days).
 
-   - **Using Zalo Mini App Extension**: navigate to the **Deploy** panel > **Login** > **Deploy**.
-   - **Using Zalo Mini App CLI**:
-     ```bash
-     zmp login
-     zmp deploy
-     ```
+## 🧑‍💻 Development
+1.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+2.  **Start** the dev server:
+    ```bash
+    zmp start
+    ```
+3.  **Open** `localhost:3000` or scan the QR code in the ZMP console.
 
-1. Open the mini app in Zalo by scanning the QR code.
-
-## Resources
-
-- [Zalo Mini App Official Website](https://mini.zalo.me/)
-- [ZaUI Documentation](https://mini.zalo.me/documents/zaui/)
-- [ZMP SDK Documentation](https://mini.zalo.me/documents/api/)
-- [DevTools Documentation](https://mini.zalo.me/docs/dev-tools/)
-- [Ready-made Mini App Templates](https://mini.zalo.me/zaui-templates)
-- [Community Support](https://mini.zalo.me/community)
+---
+*Created for the Vibe Coding Hackathon - 2026.*
