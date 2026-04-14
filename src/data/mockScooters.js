@@ -9,6 +9,10 @@ export const mockScooters = [
     status: "available",
     baseRate: 150000, // per day
     monthlyRate: 1800000,
+    renterName: null,
+    returnDate: null,
+    paymentStatus: "n/a",
+    depositStatus: "n/a",
   },
   {
     id: "VF002",
@@ -17,9 +21,13 @@ export const mockScooters = [
     lng: 108.2458,
     soc: 42,
     soh: 95,
-    status: "available",
-    baseRate: 165000, // 10% more
+    status: "in-use",
+    baseRate: 165000,
     monthlyRate: 1980000,
+    renterName: "Nguyen Van A",
+    returnDate: "2026-04-17",
+    paymentStatus: "Paid",
+    depositStatus: "Passport Held",
   },
   {
     id: "VF003",
@@ -28,9 +36,13 @@ export const mockScooters = [
     lng: 108.2238,
     soc: 92,
     soh: 99,
-    status: "available",
+    status: "in-use",
     baseRate: 150000,
     monthlyRate: 1800000,
+    renterName: "John Doe",
+    returnDate: "2026-04-15",
+    paymentStatus: "Pending",
+    depositStatus: "500k VND",
   },
   {
     id: "VF004",
