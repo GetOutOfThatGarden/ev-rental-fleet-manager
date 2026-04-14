@@ -1,0 +1,49 @@
+# 🚀 Global Antigravity Rules
+# (Mandatory .antigravityignore file)
+
+# Version Control
+.git/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+
+# Build & Framework artifacts
+dist/
+build/
+bin/
+out/
+.next/
+.expo/
+*.o
+*.out
+
+# Package Lockfiles (Token Heavy)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+poetry.lock
+
+# Python Caches
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Logs & Metrics
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System
+.DS_Store
+Thumbs.db
+
+# Large media
+*.mp4
+*.mov
+*.wav
+*.zip
+*.tar.gz
